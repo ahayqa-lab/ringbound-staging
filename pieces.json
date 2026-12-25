@@ -31,5 +31,21 @@
     "chat": "The rival in the same room as you",
     "commit": "8d0bef8b623e4a7bded259e07d7a673013e66dc6",
     "built": "2026-12-25T22:53:10.007Z"
+  },
+  {
+    "name": "rival-fight",
+    "branch": "claude/rival-fight-34888b",
+    "title": "The live fight with the rival",
+    "new": "You can fight another hero for real, for now only in the training ground. The Warrior blocks, the Thief runs around you, the Sorceress throws fire from afar.",
+    "try": [
+      "Choose Training ground. Then press Pick (Tab on a computer): the first row is “Fight another hero”.",
+      "Fight each of the three.",
+      "Is it exciting, and can you beat them?",
+      "Then answer the four short questions in the chat."
+    ],
+    "open": "",
+    "chat": "The live fight with the rival",
+    "commit": "0ede7a26f56f7c86469a5bd4eaddeaec73bc7cc5",
+    "built": "2026-12-25T22:53:12.423Z"
   }
 ]
