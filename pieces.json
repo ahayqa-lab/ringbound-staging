@@ -14,5 +14,22 @@
     "chat": "The rival stops racing and open cards",
     "commit": "bcec1efab0c01b68395af5feeddeaeefa2e1f4a3",
     "built": "2026-12-25T22:52:54.954Z"
+  },
+  {
+    "name": "rival-same-room",
+    "branch": "claude/rival-same-room-91bbbe",
+    "title": "The rival in the same room as you",
+    "new": "The rival can walk into the room you are in. It draws its own cards, and what it leaves is yours. In this test it comes along into every room you walk into.",
+    "try": [
+      "Start a game and walk through a few gates. The rival turns up every time.",
+      "Watch it draw a card and fight. Its enemies leave you alone, and you can't join in.",
+      "Take what it leaves behind.",
+      "Walk out while it is still busy.",
+      "Then say yes or no to the eight choices in the chat."
+    ],
+    "open": "?meet",
+    "chat": "The rival in the same room as you",
+    "commit": "8d0bef8b623e4a7bded259e07d7a673013e66dc6",
+    "built": "2026-12-25T22:53:10.007Z"
   }
 ]
