@@ -1,0 +1,18 @@
+[
+  {
+    "name": "rival-open-cards",
+    "branch": "claude/rival-open-cards-110be8",
+    "title": "The rival stops racing, and open cards",
+    "new": "The rival no longer goes for the Crown, so it can't end your game. You can look at everything it has at any moment, except its spells.",
+    "try": [
+      "Play a few turns, so that the rival has something.",
+      "Open the bag and press the button that says what the rival has.",
+      "Open the map and tap the rival's violet flag. That shows its cards too.",
+      "Do you like how its cards look and open?"
+    ],
+    "open": "",
+    "chat": "The rival stops racing and open cards",
+    "commit": "bcec1efab0c01b68395af5feeddeaeefa2e1f4a3",
+    "built": "2026-12-25T22:52:54.954Z"
+  }
+]
