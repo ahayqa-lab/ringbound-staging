@@ -29,8 +29,8 @@
     ],
     "open": "?meet",
     "chat": "The rival in the same room as you",
-    "commit": "8d0bef8b623e4a7bded259e07d7a673013e66dc6",
-    "built": "2026-12-25T22:53:10.007Z"
+    "commit": "3888b8beb0d4c09aafe249424238cca5c3256dc7",
+    "built": "2026-12-26T00:21:36.768Z"
   },
   {
     "name": "rival-fight",
