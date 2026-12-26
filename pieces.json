@@ -64,5 +64,21 @@
     "chat": "The live fight with the rival",
     "commit": "5e8c527bd4238cc650b16ea3b85825dfae408d8c",
     "built": "2026-12-26T00:26:22.321Z"
+  },
+  {
+    "name": "open-land",
+    "branch": "land-heights",
+    "title": "Walk the open land",
+    "new": "The whole outer region in one piece, with every place at its height and no fades. No cards, enemies, rival or turns. The land in between and the regions further in are only plain stand-ins.",
+    "try": [
+      "Walk from the Village to the Crags, the highest place in the outer region.",
+      "Look back down from the Crags.",
+      "Do the climbs and the distances feel right?",
+      "Tap Go to… to jump to another place."
+    ],
+    "open": "?land",
+    "chat": "See the rival on the map",
+    "commit": "25a9fc30e62ff4f04fedf2fceeb0c6c617e83011",
+    "built": "2026-12-26T09:09:01.437Z"
   }
 ]
