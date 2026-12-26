@@ -48,5 +48,21 @@
     "chat": "The live fight with the rival",
     "commit": "0ede7a26f56f7c86469a5bd4eaddeaec73bc7cc5",
     "built": "2026-12-26T00:02:17.100Z"
+  },
+  {
+    "name": "rival-fight-in-room",
+    "branch": "rival-fight-in-room",
+    "title": "Fight the rival",
+    "new": "You can fight the rival live in the real game. The winner takes a life, a gold or an object. In this test the rival comes into every room you are in and stays until you leave, so you don't have to chase anyone.",
+    "try": [
+      "Pick a hero and wait until the rival has walked in and is done, usually 4 to 13 seconds. Then the violet button at the top lights up.",
+      "Tap Fight. Win, and choose what you take.",
+      "Lose a fight too, and see what the rival takes from you.",
+      "Only once a day. After a win, tap Rest for the day to fight again."
+    ],
+    "open": "?meet",
+    "chat": "The live fight with the rival",
+    "commit": "5e8c527bd4238cc650b16ea3b85825dfae408d8c",
+    "built": "2026-12-26T00:26:22.321Z"
   }
 ]
