@@ -1,26 +1,5 @@
 [
   {
-    "name": "open-land",
-    "branch": "v0.12.1",
-    "title": "The Crown seen from everywhere",
-    "new": "The whole outer region in one piece, with every place at its height. New: you see the Crown of Command from everywhere, a mountain with a crown of rock in a storm. The land in between and the regions further in are only plain stand-ins.",
-    "try": [
-      "You start looking up at the Crown of Command. Do you want to go there?",
-      "Walk on and turn toward it now and then. Is it always a good sight?",
-      "Wait for the lightning. It comes every 5 to 12 seconds.",
-      "Tap Go to… to see it from another place, such as the Hills or the Plains."
-    ],
-    "open": "?land",
-    "chat": "a.main",
-    "commit": "8942f210665549dcc2823e941ab1f0db1f57deca",
-    "built": "2026-12-27T16:00:21.562Z",
-    "note": "The normal game doesn't have this land yet, so you can only see it here.",
-    "base": "0.12.1",
-    "version": "The Crown seen from everywhere, on 0.12.1",
-    "kind": "room",
-    "lacks": "Only a walk: no map, no cards, no fights and no rival."
-  },
-  {
     "name": "jumping-climbing",
     "branch": "v0.12.3",
     "title": "Jumping and climbing",
