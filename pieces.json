@@ -2,8 +2,8 @@
   {
     "name": "open-land",
     "branch": "v0.12.1",
-    "title": "The Crown seen from everywhere",
-    "new": "The walk through the open land: the whole outer region in one piece, with every place at its height and no fades. New: you see the Crown of Command from everywhere, a mountain with a crown of rock in a storm. No cards, enemies, rival or turns. The land in between and the regions further in are only plain stand-ins.",
+    "title": "A walk through the open land, with the Crown",
+    "new": "Only a walk. No cards, no fights, no rival and no map. The normal game doesn't have this land yet. This is version 0.12.1: the whole outer region in one piece, with every place at its height, and you see the Crown of Command from everywhere. The land in between and the regions further in are only plain stand-ins.",
     "try": [
       "You start looking up at the Crown of Command. Do you want to go there?",
       "Walk on and turn toward it now and then. Is it always a good sight?",
@@ -13,10 +13,10 @@
     "open": "?land",
     "chat": "a.main",
     "commit": "8942f210665549dcc2823e941ab1f0db1f57deca",
-    "built": "2026-12-27T14:54:41.057Z",
-    "note": "You can only see this here. The normal game has no open land yet.",
+    "built": "2026-12-27T15:56:32.831Z",
+    "note": "Looking for the game itself, with the map and the rival? That is the other one on this page.",
     "base": "0.12.1",
-    "version": "The Crown seen from everywhere, on 0.12.1"
+    "version": "A walk through the open land, with the Crown, on 0.12.1"
   },
   {
     "name": "jumping-climbing",

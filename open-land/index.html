@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <link rel="icon" href="data:," />
-    <title>Test: The Crown seen from everywhere</title>
+    <title>Test: A walk through the open land, with the Crown</title>
     <meta name="robots" content="noindex" />
     <script>
       for (const what of ['getItem', 'setItem', 'removeItem']) { const real = Storage.prototype[what]; Storage.prototype[what] = function (key, ...rest) { return real.call(this, "staging/open-land/" + key, ...rest); }; }
@@ -18,7 +18,7 @@
     <link rel="stylesheet" crossorigin href="/ringbound-staging/assets/index-ByYV4bFG.css">
   </head>
   <body>
-    <div id="staging"><b>TEST · The Crown seen from everywhere, on 0.12.1</b></div>
+    <div id="staging"><b>TEST · A walk through the open land, with the Crown, on 0.12.1</b></div>
     <main id="app">
       <canvas id="game-canvas" aria-label="Ringbound game view"></canvas>
       <div id="dusk"><i class="night"></i><i class="hatch"></i><i class="dawn"></i></div>
