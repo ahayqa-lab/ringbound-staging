@@ -5,8 +5,8 @@
     "title": "The monsters and the Hollow King",
     "new": "The whole game. New: 21 more monsters are real 3D figures now, 24 in all. The Hollow King has something new too. The Options menu is also in it, with picture quality, full screen, the keys and the cheats.",
     "try": [
-      "Meet the monsters: Training ground on the start screen, then Tab, or Pick on a phone, and choose one. Try a small one, a big one, the Lion and the Dragon.",
-      "Fight the Hollow King: Start game, Pause (P), Options, switch Teleport on. Then open the map with Tab and pick the Crown of Command. Do it once without God mode.",
+      "Meet the monsters: Training ground on the start screen, then Tab, or Pick on a phone. Scroll down in the list to the enemies and choose one. Try a small one, a big one, the Lion and the Dragon.",
+      "Fight the Hollow King: Start game, Pause (P), Options, switch Teleport on. He is strong, so give yourself more Strength, Craft and lives there too, under Set your numbers. Then open the map with Tab and pick the Hollow King in the middle. Do it once without God mode.",
       "Options: try full screen and the picture quality.",
       "Play a few minutes on a phone, held sideways."
     ],
@@ -17,6 +17,6 @@
     "commit": "ffc94cdf7a73245599d2ff31e8d9acc8724ffae4",
     "base": "0.12.6",
     "version": "The monsters and the Hollow King, on 0.12.6",
-    "built": "2026-12-27T16:23:57.198Z"
+    "built": "2026-12-27T16:39:41.021Z"
   }
 ]
