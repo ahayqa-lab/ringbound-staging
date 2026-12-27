@@ -1,18 +1,21 @@
 [
   {
     "name": "open-land",
-    "branch": "land-heights",
-    "title": "Walk the open land",
-    "new": "The whole outer region in one piece, with every place at its height and no fades. No cards, enemies, rival or turns. The land in between and the regions further in are only plain stand-ins.",
+    "branch": "v0.12.1",
+    "title": "The Crown seen from everywhere",
+    "new": "The walk through the open land: the whole outer region in one piece, with every place at its height and no fades. New: you see the Crown of Command from everywhere, a mountain with a crown of rock in a storm. No cards, enemies, rival or turns. The land in between and the regions further in are only plain stand-ins.",
     "try": [
-      "Walk from the Village to the Crags, the highest place in the outer region.",
-      "Look back down from the Crags.",
-      "Do the climbs and the distances feel right?",
-      "Tap Go to… to jump to another place."
+      "You start looking up at the Crown of Command. Do you want to go there?",
+      "Walk on and turn toward it now and then. Is it always a good sight?",
+      "Wait for the lightning. It comes every 5 to 12 seconds.",
+      "Tap Go to… to see it from another place, such as the Hills or the Plains."
     ],
     "open": "?land",
-    "chat": "See the rival on the map",
-    "commit": "25a9fc30e62ff4f04fedf2fceeb0c6c617e83011",
-    "built": "2026-12-26T09:09:01.437Z"
+    "chat": "a.main",
+    "commit": "8942f210665549dcc2823e941ab1f0db1f57deca",
+    "built": "2026-12-27T14:54:41.057Z",
+    "note": "You can only see this here. The normal game has no open land yet.",
+    "base": "0.12.1",
+    "version": "The Crown seen from everywhere, on 0.12.1"
   }
 ]
