@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Test: The valley</title>
+<meta name="description" content="A test: the Town, the Village and the outer rooms of the game on the real land around Conques, in its real size.">
+<meta name="robots" content="noindex"><link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;color-scheme:light;background:#cfe4ec;color:#241a20;font:16px/1.4 Palatino,"Palatino Linotype",serif;-webkit-user-select:none;user-select:none}
+canvas#view{position:fixed;inset:0;width:100%;height:100%;touch-action:none;outline:0}
+#top{position:fixed;left:0;right:0;top:0;padding:calc(10px + env(safe-area-inset-top)) 12px 0;display:flex;flex-wrap:wrap;gap:8px;pointer-events:none}#top>*{pointer-events:auto}
+button,select{font:inherit;min-height:44px;padding:8px 14px;border:2px solid #241a20;background:#f7f2e2;color:#241a20;border-radius:6px;cursor:pointer}button[aria-pressed=true]{background:#241a20;color:#fff}:is(button,select):focus-visible{outline:3px solid #e5b04a}
+#say{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));pointer-events:none;color:#fff;text-shadow:0 1px 3px #000,0 0 8px #000a;font-size:15px}#say b{font-size:20px;display:block}#say small{font-size:13px;display:block}
+#stick{position:fixed;right:22px;bottom:calc(110px + env(safe-area-inset-bottom));width:124px;height:124px;border-radius:50%;background:#f7f2e255;border:2px solid #f7f2e2;touch-action:none}#stick i{position:absolute;left:36px;top:36px;width:48px;height:48px;border-radius:50%;background:#f7f2e2}
+#wait{position:fixed;inset:0;display:grid;place-items:center;background:#cfe4ec;font-size:20px}[hidden]{display:none!important}
+#map{position:fixed;inset:0;background:#1d2230f2;overflow:auto;touch-action:pan-y}#sheet{position:relative;margin:76px auto 24px;width:min(94vw,560px)}#sheet img,#sheet svg{display:block;width:100%}#sheet svg{position:absolute;inset:0;height:100%;overflow:visible}
+#bar{position:fixed;left:0;right:0;top:0;padding:calc(10px + env(safe-area-inset-top)) 12px 10px;display:flex;flex-wrap:wrap;gap:8px;z-index:2;background:#1d2230}
+.spot{position:absolute;transform:translate(-50%,-50%);min-height:0;padding:1px 8px;font-size:14px;font-weight:700;white-space:nowrap}
+#sunbox{display:flex;align-items:center;gap:10px;min-height:44px;padding:4px 12px;border:2px solid #241a20;background:#f7f2e2;color:#241a20;border-radius:6px}#lit{width:8.2em}#light{width:130px;height:34px;margin:0;accent-color:#241a20}
+@media(max-width:560px){#sheet{margin-top:138px}}
+#staging{position:fixed;inset:0;z-index:99;pointer-events:none;border:3px solid #8f55c4}#staging b{position:absolute;left:50%;bottom:0;transform:translateX(-50%);padding:1px 9px 0;border-radius:6px 6px 0 0;font:700 10px/1.25 system-ui,sans-serif;white-space:nowrap;color:#fff;background:#8f55c4}
+#fresh{background:#6d3aa0;color:#fff}
+</style>  <script>window.FILES={"land":"./land-6f608dfc.json","paint":"./paint-d17825d4.webp","map":"./map-e921c3ee.jpg","town":"./town-a375b3f1.json","v":"f5cf2e9f"}</script><script type="module" crossorigin src="./assets/main-RhO3pa1S.js"></script>
+</head><body><div id="staging"><b>Test room · The valley</b></div><canvas id="view" tabindex="0" aria-label="The valley"></canvas>
+<div id="top"><select id="jump" aria-label="Go to a place"><option value="">Go to…</option></select><label id="sunbox"><span id="lit">Bright day</span><input id="light" type="range" min="0" max="200" value="0" aria-label="Light, from bright day over late golden sun to grey mist"></label><button id="fast" aria-pressed="false">Run fast</button><button id="chart">Map</button><button id="fallen" aria-pressed="false">The Sentinel has fallen</button><button id="fresh" hidden>New version</button></div>
+<div id="say"><b></b><span></span><small>Heights: IGN, RGE ALTI, December 2026. Roads after OpenTopoMap (CC BY-SA), © OpenStreetMap contributors.</small></div><div id="stick" hidden><i></i></div>
+<div id="map" hidden><div id="bar"><button id="back">Back</button><button id="ways" aria-pressed="false">Show the ways</button><button id="secret" aria-pressed="false">Show the hidden way</button></div><div id="sheet"><img src="./map-e921c3ee.jpg" loading="lazy" alt="Map of the valley"><svg preserveAspectRatio="none"></svg></div></div>
+<div id="wait">Loading the valley…</div></body></html>
