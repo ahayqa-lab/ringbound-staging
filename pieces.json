@@ -24,7 +24,7 @@
     "new": "The Town, the Village and the outer rooms on real land, now inside the real game: its heroes, controls, fights and sounds. It changes often; an open page says when there is something new.",
     "try": [
       "Start in the Village and go down to the Town.",
-      "Bring an enemy with Pick and fight on a slope.",
+      "Bring any enemy or hero with Tab or Pick, on a slope or in the Town: they find the way round the houses.",
       "Open the pause menu: go to a place, move the light, look at the map, let the Sentinel fall."
     ],
     "open": "",
@@ -32,6 +32,6 @@
     "elsewhere": true,
     "kind": "room",
     "lacks": "Nothing counts here: no cards, no days, no rival.",
-    "built": "2026-12-29T22:33:36.788Z"
+    "built": "2026-12-29T22:54:43.177Z"
   }
 ]
