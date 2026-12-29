@@ -3,19 +3,19 @@
     "name": "newest",
     "branch": "origin/main",
     "title": "The newest game",
-    "new": "The whole game as it is right now. New since the public version: other mouse buttons for fighting, 24 enemies as real 3D figures, a new look for the Hollow King, and the Options menu with full screen, picture quality, the keys and the cheats.",
+    "new": "The whole game as it is right now. New since the last time on this page: the new fights. Three types of hero (the Warrior slow and heavy, the Sorceress in the middle, the Thief fast), stamina, locking on to an enemy, heavy enemies that don't flinch from every blow, and the Giant with moves of his own.",
     "try": [
-      "A few fights in the training ground, it is on the start screen: Tab (or Pick on a phone), scroll down to the enemies and choose one. Fast attack: left mouse button. Heavy attack: hold Shift and press the left button. Block: the right button, with a Shield. The Warrior has one.",
-      "The Hollow King without God mode: Start game, Pause (P), Options, switch Teleport on. He is strong, so give yourself more Strength, Craft and lives there too, under Set your numbers. Then open the map with Tab and pick the Hollow King in the middle.",
-      "Then a normal game for a few turns, with the rival."
+      "The training ground, it is on the start screen: Tab (or Pick on a phone) shows the enemies. Fight the Hobgoblin and the Giant, with each of the three heroes. H changes the hero.",
+      "In a fight, lock on to the enemy with Q (not on a phone yet). Then dodge and block, and keep an eye on your stamina. Blocking needs a Shield, and the Warrior has one.",
+      "Then a normal game for a few turns, with the map, the cards and the rival."
     ],
     "open": "",
     "chat": "a.main",
     "kind": "game",
-    "note": "The new mouse buttons came in without a test, so that you can play right away. If something feels odd, remember roughly where you were and what you did.",
-    "commit": "cb056e70b06af5321fcdf82126aba84e1187b5b7",
-    "base": "0.12.10",
-    "version": "The newest game, on 0.12.10",
-    "built": "2026-12-27T18:49:40.509Z"
+    "note": "",
+    "commit": "f97d03fb012a544faac5a47a6512c4d2461c3606",
+    "base": "0.12.18",
+    "version": "The newest game, on 0.12.18",
+    "built": "2026-12-29T17:37:08.528Z"
   }
 ]
