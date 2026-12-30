@@ -21,7 +21,7 @@
   {
     "name": "valley",
     "title": "The valley",
-    "new": "The Town, the Village and the outer rooms on real land, now inside the real game: its heroes, controls, fights and sounds. New: everything can be reached with a controller, the camera rises on a slope, and the Town is lighter for a phone. It changes often; an open page says when there is something new.",
+    "new": "The Town, the Village and the outer rooms on real land, now inside the real game: its heroes, controls, fights and sounds. New: the Town stands on gentle ground, without cliffs and sunken houses. It changes often; an open page says when there is something new.",
     "try": [
       "Start in the Village and go down to the Town.",
       "Bring any enemy or hero with Tab or Pick, on a slope or in the Town: they find the way round the houses.",
@@ -32,6 +32,6 @@
     "elsewhere": true,
     "kind": "room",
     "lacks": "Nothing counts here: no cards, no days, no rival.",
-    "built": "2026-12-30T00:00:28.999Z"
+    "built": "2026-12-30T08:54:17.836Z"
   }
 ]
