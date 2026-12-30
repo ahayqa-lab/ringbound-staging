@@ -9,14 +9,14 @@
     <script>
       for (const what of ['getItem', 'setItem', 'removeItem']) { const real = Storage.prototype[what]; Storage.prototype[what] = function (key, ...rest) { return real.call(this, 'staging/valley/' + key, ...rest); }; }
       { const real = IDBFactory.prototype.open; IDBFactory.prototype.open = function (name, ...rest) { return real.call(this, 'staging/valley/' + name, ...rest); }; }
-      setInterval(async () => { const e = document.querySelector('#fresh'); if (document.hidden || !e || !e.hidden) return; try { e.hidden = (await (await fetch('./version.json?' + Date.now(), { cache: 'no-store' })).json()).v === 'a23689a2'; } catch { /* the next time */ } }, 60000);
+      setInterval(async () => { const e = document.querySelector('#fresh'); if (document.hidden || !e || !e.hidden) return; try { e.hidden = (await (await fetch('./version.json?' + Date.now(), { cache: 'no-store' })).json()).v === '28fc92fb'; } catch { /* the next time */ } }, 60000);
     </script>
     <style>
       #staging { position: fixed; inset: 0; z-index: 2147483647; pointer-events: none; border: 3px solid #8f55c4; }
       #staging b { position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); padding: 1px 9px 0; border-radius: 6px 6px 0 0; font: 700 10px/1.25 system-ui, sans-serif; white-space: nowrap; color: #fff; background: #8f55c4; }
       #fresh { position: absolute; left: 50%; top: 8px; transform: translateX(-50%); pointer-events: auto; padding: 8px 14px; border: 0; border-radius: 6px; font: 700 14px/1.25 system-ui, sans-serif; color: #fff; background: #8f55c4; cursor: pointer; } #fresh[hidden] { display: none; }
     </style>
-    <script type="module" crossorigin src="./assets/index-CUiCipJn.js"></script>
+    <script type="module" crossorigin src="./assets/index-Cgn1CNBM.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-BasfqBXw.css">
     <meta name="version" content="The valley, on 0.13">
   </head>
